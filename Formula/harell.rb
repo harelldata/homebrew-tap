@@ -5,20 +5,20 @@
 class Harell < Formula
   desc "Command-line client for the Harell Data platform"
   homepage "https://harelldata.com"
-  version "0.1.0"
+  version "0.2.0"
 
   on_macos do
     if Hardware::CPU.intel?
-      url "https://github.com/harelldata/homebrew-tap/releases/download/v0.1.0/harell_0.1.0_darwin_amd64.tar.gz"
-      sha256 "2d4d66c3bb6cc598ab5054dff01ef49e5a0f13812e735b5d33b4c406e012f7c0"
+      url "https://github.com/harelldata/homebrew-tap/releases/download/v0.2.0/harell_0.2.0_darwin_amd64.tar.gz"
+      sha256 "1666fd97f6e538089559a5e9ab79af365cf0a3937eeca2b04b661f5dd078fbf4"
 
       define_method(:install) do
         bin.install "harell"
       end
     end
     if Hardware::CPU.arm?
-      url "https://github.com/harelldata/homebrew-tap/releases/download/v0.1.0/harell_0.1.0_darwin_arm64.tar.gz"
-      sha256 "77584cf2f9c6ec4636e8ff3ad37bf70e31fbbffbc1a94cf027af96e602e57475"
+      url "https://github.com/harelldata/homebrew-tap/releases/download/v0.2.0/harell_0.2.0_darwin_arm64.tar.gz"
+      sha256 "448fa1cc39afabf9e8160bd5a8f5a3db4020485bba1485c9489a32f17ca384f4"
 
       define_method(:install) do
         bin.install "harell"
@@ -28,15 +28,15 @@ class Harell < Formula
 
   on_linux do
     if Hardware::CPU.intel? && Hardware::CPU.is_64_bit?
-      url "https://github.com/harelldata/homebrew-tap/releases/download/v0.1.0/harell_0.1.0_linux_amd64.tar.gz"
-      sha256 "8ad09abebea989e24ef8ef935b2f958c74b6c61660c8e67774f01b5c51380253"
+      url "https://github.com/harelldata/homebrew-tap/releases/download/v0.2.0/harell_0.2.0_linux_amd64.tar.gz"
+      sha256 "bcddaca1bd7c2243bb5fbbe68e2801b0af672f4765f722b1efda7ec8d1baddd1"
       define_method(:install) do
         bin.install "harell"
       end
     end
     if Hardware::CPU.arm? && Hardware::CPU.is_64_bit?
-      url "https://github.com/harelldata/homebrew-tap/releases/download/v0.1.0/harell_0.1.0_linux_arm64.tar.gz"
-      sha256 "8562a4a0b7c99e9f4205b0007ecc47b2f5776291fe0c51203384b39e98bc0f65"
+      url "https://github.com/harelldata/homebrew-tap/releases/download/v0.2.0/harell_0.2.0_linux_arm64.tar.gz"
+      sha256 "f4d71140a972133317406e2f3bf045407b8c6f72516e00aae34cfc64149e5299"
       define_method(:install) do
         bin.install "harell"
       end
