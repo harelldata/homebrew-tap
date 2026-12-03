@@ -90,6 +90,9 @@ jobs:
           set -euo pipefail
           brew tap-new --no-git harell-ci/candidate
           cp Formula/harell.rb "$(brew --repository harell-ci/candidate)/Formula/harell.rb"
+          # Homebrew loads formulae from non-official taps only once trusted;
+          # trust just this formula in the throwaway tap.
+          brew trust --formula harell-ci/candidate/harell
           # `--except version`: GoReleaser writes an explicit version stanza
           # that Homebrew's audit reports as redundant with the URL's version.
           brew audit --strict --online --except version harell-ci/candidate/harell
